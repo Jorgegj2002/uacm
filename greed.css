@@ -1,0 +1,19 @@
+.contenedor{
+    display: grid;
+    place-items: center;
+   /* grid-template-columns: 1fr 1fr 1fr;*/
+   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+
+    gap: 25px;
+}
+img{
+    
+    border: 1px solid lightblue;
+    box-shadow: 0 0 0 3px rgb(207, 17, 45);
+    transition: transform 0.3s ease;
+    opacity: 1;
+}
+img:hover{
+    transform: scale(1.05);
+  opacity: .8;  
+}
